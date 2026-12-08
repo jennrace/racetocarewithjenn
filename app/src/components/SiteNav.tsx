@@ -12,7 +12,7 @@ export function SiteNav() {
             <a href="#bio">Bio</a>
           </li>
           <li>
-            <Link to="/rates">Rates &amp; Testimonials</Link>
+            <a href="#testimonials">Testimonials</a>
           </li>
           <li>
             <Link to="/calendar">Calendar</Link>

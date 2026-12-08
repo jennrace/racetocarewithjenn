@@ -1,0 +1,12 @@
+:root {
+  --color-page-bg: #7DB5B5;
+  --color-hero: #6BC9C8;
+  --color-panel: #85C2C2;
+  --color-side-strip: #8AB8B8;
+  --color-button-label: #336666;
+  --color-darkest: #285151;
+  --color-text: #10201F;
+
+  --font-heading: "Nunito", sans-serif;
+  --font-body: "Lato", sans-serif;
+}

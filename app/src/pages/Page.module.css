@@ -1,0 +1,16 @@
+.page {
+  max-width: 100%;
+  margin: 1rem;
+  padding: 1.25rem;
+  border-left: 0.75rem solid var(--color-side-strip);
+  background: var(--color-panel);
+}
+
+.page h1 {
+  margin: 0 0 0.5rem;
+  color: var(--color-darkest);
+}
+
+.page p {
+  margin: 0;
+}

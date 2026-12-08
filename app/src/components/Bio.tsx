@@ -26,7 +26,7 @@ export function Bio() {
         <a className="btn secondary" href="https://calendly.com/jenn_race/">
           Calendar
         </a>
-        <a className="btn secondary" href="https://r.rover.com/BMi5e6">
+        <a className="btn secondary" href="#testimonials">
           Testimonials
         </a>
       </div>

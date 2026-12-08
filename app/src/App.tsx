@@ -3,7 +3,6 @@ import styles from './App.module.css'
 import { CalendarPage } from './pages/CalendarPage.tsx'
 import { HomePage } from './pages/HomePage.tsx'
 import { NotFoundPage } from './pages/NotFoundPage.tsx'
-import { RatesPage } from './pages/RatesPage.tsx'
 
 function StubLayout() {
   return (
@@ -14,7 +13,7 @@ function StubLayout() {
           <NavLink to="/" end>
             Home
           </NavLink>
-          <NavLink to="/rates">Rates</NavLink>
+          <a href="/#testimonials">Testimonials</a>
           <NavLink to="/calendar">Calendar</NavLink>
         </nav>
       </header>
@@ -29,7 +28,6 @@ export default function App() {
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route element={<StubLayout />}>
-          <Route path="/rates" element={<RatesPage />} />
           <Route path="/calendar" element={<CalendarPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Route>

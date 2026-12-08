@@ -66,7 +66,6 @@ section{margin-top:36px}
 .card p{margin:0}
 .card .more{margin-top:auto;display:inline-flex;align-items:center;align-self:flex-start;min-height:var(--tap);font-weight:800;font-size:17px;color:var(--deep);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:2px}
 .card .more:hover{text-decoration-thickness:3px}
-.rates-list{margin:6px 0 0;padding-left:20px}
 
 .payments{background:var(--card);border:1px solid var(--card-border);border-radius:var(--r-lg);padding:20px;box-shadow:var(--shadow-card)}
 .payments .wrap{position:relative;background:#fff url(/assets/payments/payments-frame.png) center/100% 100% no-repeat;border-radius:var(--r-md);aspect-ratio:1745/596;padding:0 7%;display:flex;flex-direction:column}
@@ -187,4 +186,50 @@ footer.site{margin-top:22px;text-align:center;font-size:16px;font-weight:700;col
     padding:8px 40px 8px;border-left:2px solid rgba(23,63,63,.18);
   }
   .bio .actions .btn{width:100%;max-width:260px}
+}
+
+/* ===== v8: Testimonials section (replaces the Rates/Calendar row) + full-width Calendar card ===== */
+.testimonials .label{margin-bottom:16px}
+.t-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.t-card{
+  background:var(--card);border:1px solid var(--card-border);border-radius:var(--r-lg);
+  padding:20px;display:flex;flex-direction:column;gap:14px;box-shadow:var(--shadow-card);
+}
+.t-quote{
+  margin:0;flex:1;
+  border:2px dashed var(--deep);border-radius:var(--r-md);
+  background:var(--card-soft);color:var(--deep);
+  min-height:150px;padding:20px 16px;
+  display:flex;align-items:center;justify-content:center;text-align:center;
+  font-style:italic;font-size:17px;line-height:1.5;
+}
+.t-name{
+  margin:0;display:flex;align-items:baseline;gap:6px;
+  font-family:var(--font-heading);font-weight:800;font-size:20px;line-height:1.3;color:var(--deep);
+}
+.t-mark{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:34px;line-height:0;position:relative;top:10px;color:var(--deep)}
+
+/* Rover link restored under the three testimonial cards (same URL as the v7 bio button; no target/rel there either).
+   Label "Rover Reviews" is the original site's text for this link (rates page). */
+.t-more{margin:20px 0 0;display:flex;justify-content:center}
+@media (max-width:480px){
+  .t-more{margin-top:16px}
+  .t-more .btn{width:auto;min-width:220px}
+}
+
+/* full-width Calendar card: text left, outlined secondary button right */
+.calendar-card{flex-direction:row;align-items:center;justify-content:space-between;gap:24px 40px;padding:28px 36px}
+.calendar-copy{display:flex;flex-direction:column;gap:12px;min-width:0}
+.calendar-copy .label{margin:0}
+.calendar-card > .btn{flex:none}
+
+/* tablet: keep 3 across down to 641; phone (<=640) stacks testimonials and the Calendar card */
+@media (max-width:900px){
+  .calendar-card{padding:20px}
+}
+@media (max-width:640px){
+  .t-grid{grid-template-columns:1fr;gap:16px}
+  .t-quote{min-height:120px}
+  .calendar-card{flex-direction:column;align-items:stretch;gap:18px}
+  .calendar-card > .btn{width:100%}
 }

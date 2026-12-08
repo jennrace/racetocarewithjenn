@@ -3,13 +3,13 @@
 }
 
 .header {
-  background: var(--color-hero);
+  background: var(--hero);
   padding: 1rem;
 }
 
 .brand {
   margin: 0 0 0.75rem;
-  color: var(--color-darkest);
+  color: var(--deep);
   font-family: var(--font-heading);
   font-weight: 800;
 }
@@ -21,11 +21,11 @@
 }
 
 .nav a {
-  color: var(--color-button-label);
+  color: var(--deep);
   font-family: var(--font-heading);
   font-weight: 700;
 }
 
 .nav a[aria-current='page'] {
-  color: var(--color-darkest);
+  color: var(--deep);
 }

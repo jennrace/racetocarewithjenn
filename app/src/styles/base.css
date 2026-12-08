@@ -1,42 +1,11 @@
 @import "./tokens.css";
 
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--deep);font-family:var(--font-body);font-size:var(--fs-body);line-height:var(--lh-body)}
+h1,h2,h3,.btn,.nav a{font-family:var(--font-heading)}
+a{color:inherit}
 
-html,
-body {
-  margin: 0;
-  max-width: 100%;
-  overflow-x: hidden;
-}
-
-body {
-  min-height: 100vh;
-  background: var(--color-page-bg);
-  color: var(--color-text);
-  font-family: var(--font-body);
-  line-height: 1.5;
-}
-
-h1,
-h2,
-h3,
-h4,
-h5,
-h6,
-button {
-  font-family: var(--font-heading);
-}
-
-button,
-label {
-  color: var(--color-button-label);
-}
-
-:focus-visible {
-  outline: 3px solid var(--color-darkest);
-  outline-offset: 3px;
-}
+/* focus: double ring (white halo + deep teal) so it shows on green, hero, white and dark-teal fills */
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;box-shadow:0 0 0 3px var(--white)}
+.rts :focus-visible{outline-color:var(--focus-inverse);box-shadow:0 0 0 3px var(--banner)}

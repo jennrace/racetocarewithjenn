@@ -1,12 +1,40 @@
-:root {
-  --color-page-bg: #7DB5B5;
-  --color-hero: #6BC9C8;
-  --color-panel: #85C2C2;
-  --color-side-strip: #8AB8B8;
-  --color-button-label: #336666;
-  --color-darkest: #285151;
-  --color-text: #10201F;
+/* ===== v4 tokens: original green page + original side doodles, tinted seafoam cards, deep-teal headers/actions ===== */
+:root{
+  /* color */
+  --bg:#7db5b5;            /* page background: the original site green */
+  --hero:#6bc9c8;          /* hero panel, from the kitten banner art */
+  --card:#abd9d9;          /* text panels and cards: seafoam tint of the original teal (hue 180) */
+  --card-soft:#d5eeed;     /* secondary-button fill, photo frames, QR tiles: lighter seafoam */
+  --card-border:rgba(23,63,63,.24); /* 1px edge on cards */
+  --tint:#e6f5f4;          /* secondary-button hover fill */
+  --deep:#173f3f;          /* text on green, primary button, labels, links */
+  --deep-hover:#0f2e2e;    /* primary button hover/active */
+  --ink:#142220;           /* body copy inside cards */
+  --banner:#336666;        /* Race to Style banner (original art) */
+  --banner-link:#c9f3f1;   /* link inside the banner */
+  --line:#d3e3e1;          /* hairline (unused on cards in v4) */
+  --white:#ffffff;
+  --focus:#173f3f;         /* focus ring on light/green surfaces */
+  --focus-inverse:#ffffff; /* focus ring on dark surfaces (banner) */
 
-  --font-heading: "Nunito", sans-serif;
-  --font-body: "Lato", sans-serif;
+  /* type */
+  --font-heading:Nunito,"Trebuchet MS",Arial,sans-serif;
+  --font-body:Lato,"Segoe UI",Arial,sans-serif;
+  --fs-body:18px;
+  --lh-body:1.6;
+  --measure:65ch;
+
+  /* spacing (4px base) */
+  --sp-1:4px; --sp-2:8px; --sp-3:12px; --sp-4:16px; --sp-5:24px; --sp-6:32px; --sp-7:40px; --sp-8:56px;
+
+  /* radii */
+  --r-sm:10px; --r-md:14px; --r-lg:20px; --r-xl:24px; --r-pill:999px;
+
+  /* shadows */
+  --shadow-card:0 1px 2px rgba(23,63,63,.10), 0 10px 24px -10px rgba(23,63,63,.30);
+  --shadow-hero:0 1px 2px rgba(23,63,63,.10), 0 12px 28px -12px rgba(23,63,63,.32);
+  --shadow-primary:0 4px 0 rgba(15,46,46,.35);
+
+  /* controls */
+  --tap:44px;
 }
